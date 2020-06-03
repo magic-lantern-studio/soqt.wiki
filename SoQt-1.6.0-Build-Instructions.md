@@ -3,7 +3,6 @@ This page describes how to build version 1.6.0 of the SoQt GUI for Coin 3D. Thes
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Download the Source](#download-the-source)
-* [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 * [SoQt Build Instructions](#soqt-build-instructions)
   * [Run CMake](#run-cmake)
   * [Build SoQt](#build-soqt)
