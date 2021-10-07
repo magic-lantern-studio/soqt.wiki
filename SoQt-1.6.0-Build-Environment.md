@@ -19,7 +19,7 @@ SoQt has the following dependencies:
 The Coin 3D SoQt source code resides on Github (https://github.com/magic-lantern-studio/soqt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-$ git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soqt soqt
+git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soqt soqt
 ````
 
 This will create the _soqt_ directory and set the branch to _magiclantern_, bringing in the _sogui_ modifications made for the Magic Lantern project.
@@ -45,8 +45,8 @@ This will create a **soqt_build** directory containing the build Makefile hierar
 Build the SoQt library, **libSoQt.so**:
 
 ````
-$ cd soqt_build
-$ make
+cd soqt_build
+make
 ````
 
 ## Install SoQt
@@ -54,7 +54,7 @@ $ make
 To install the library, header files and documentation, do the following:
 
 ````
-$ make install
+make install
 ````
 
 The library will be installed in _/usr/local/lib/libSoQt.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/soqt/html_ directory. The manual pages are installed into _/usr/local/man_.
