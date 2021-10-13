@@ -1,5 +1,7 @@
 This page describes how to build version 1.6.0 of the SoQt GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
+> **_Note:_** These instructions work for both the Linux and MacOS platforms.
+
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Download the Source](#download-the-source)
