@@ -14,9 +14,10 @@ This version of SoQt should work independently of Magic Lantern and may be used 
 
 This library is dependent on the [Coin](https://github.com/magic-lantern-studio/coin) project. Please build and install that project prior to building SoQt.
 
-SoQt is built using CMake tools. It is maintained and tested on the Windows 10 and Ubuntu 18.04 LTS 64-bit platforms.
+SoQt is built using CMake tools. It is maintained and tested on the Windows 10, Ubuntu 18.04 LTS 64-bit, and Macintosh OS platforms.
 
 For information on how to build SoQt:
 
 * [[SoQt 1.6.0 Build Environment for Linux]]
 * [[SoQt 1.6.0 Build Environment for Windows]]
+* [SoQt 1.6.0 Build environment for Macintash]()
