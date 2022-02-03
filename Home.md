@@ -20,4 +20,4 @@ For information on how to build SoQt:
 
 * [[SoQt 1.6.0 Build Environment for Linux]]
 * [[SoQt 1.6.0 Build Environment for Windows]]
-* [SoQt 1.6.0 Build environment for Macintash]()
+* [SoQt 1.6.0 Build environment for Macintosh](https://github.com/magic-lantern-studio/soqt/wiki/SoQt-1.6.0-Build-Environment-for-Linux)
