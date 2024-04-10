@@ -30,7 +30,7 @@ Note that the master branch contains the source from the original Coin3D SoQt v1
 
 # SoQt Build Instructions
 
-These instructions focus on building the SoQt GUI library using CMake. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
+These instructions focus on building the SoQt GUI library using CMake. The instructions are geared towards an Ubuntu 22.04 LTS host development platform.
 
 ## Run CMake
 
