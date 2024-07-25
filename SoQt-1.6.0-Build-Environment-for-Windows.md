@@ -19,7 +19,7 @@ SoQt has the following dependencies:
 The Coin 3D SoQt source code resides on Github (https://github.com/magic-lantern-studio/soqt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-git clone --recurse-submodules --branch magiclantern https://github.com/magic-lantern-studio/soqt soqt
+git clone --recurse-submodules --branch magiclantern git@github.com:magic-lantern-studio/soqt.git soqt
 ````
 
 This will create the _soqt_ directory and set the branch to _magiclantern_, bringing in the _sogui_ modifications made for the Magic Lantern project.
